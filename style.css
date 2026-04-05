@@ -1,0 +1,98 @@
+:root {
+    --primary: #6366f1;
+    --bg-dark: #1a1a2e;
+    --card-bg: #16213e;
+    --text-color: #ffffff;
+    --accent: #e94560;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+.container {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 450px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    font-size: 1.2rem;
+    border: 1px solid var(--accent);
+    display: inline-block;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #0f3460;
+    background: #0f3460;
+    color: white;
+    outline: none;
+}
+
+button#add-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button#add-btn:hover {
+    filter: brightness(1.2);
+}
+
+.todo-item {
+    background: #0f3460;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.todo-item.completed .task-text {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.item-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls button {
+    margin-left: 5px;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.date-text {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
